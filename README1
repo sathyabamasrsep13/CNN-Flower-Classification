@@ -1,0 +1,48 @@
+# CNN Model for Flower Classification 🌸
+
+## Project Overview
+This project uses a Convolutional Neural Network (CNN) to classify flower images into five categories: Daisy, Dandelion, Rose, Sunflower, and Tulip.
+
+## Dataset
+- **Source:** TensorFlow Flower Photos Dataset
+- **Total Images:** 3,670
+- **Training Images:** 2,936
+- **Validation Images:** 734
+- **Number of Classes:** 5
+
+## Technologies Used
+- Python
+- TensorFlow / Keras
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Google Colab
+
+## Model Architecture
+The CNN model consists of:
+- Convolutional Layers
+- Max Pooling Layers
+- Flatten Layer
+- Dense Layers
+- Softmax Output Layer
+
+## Model Performance
+
+| Metric | Training | Validation |
+|---|---:|---:|
+| Accuracy | 97.17% | 60.76% |
+| Loss | 0.0897 | 2.3075 |
+
+## Prediction Result
+The model was tested with a Rose image but incorrectly predicted it as Tulip with 99.96% probability.
+
+The results indicate overfitting and limited generalization to unseen images.
+
+## Future Improvements
+- Apply Data Augmentation.
+- Add Dropout layers.
+- Use Batch Normalization.
+- Explore Transfer Learning techniques.
+
+## Conclusion
+This project demonstrates the application of CNNs in flower image classification. Although the model achieved high training accuracy, its validation performance indicates that further improvements are needed to reduce overfitting and improve prediction accuracy.
